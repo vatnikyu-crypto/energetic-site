@@ -1,0 +1,61 @@
+{% extends 'main/base.html' %}
+{% load static %}
+
+{% block title %}Поздравление с Днём Энергетика и Новым годом{% endblock %}
+
+{% block content %}
+<div id="news-meta" style="display: none;">
+    <h1 id="meta-title">С Днём энергетика и наступающим Новым годом!</h1>
+    <span id="meta-date">22.12.2026</span>
+</div>
+<article class="max-w-4xl mx-auto px-6 py-24">
+    <a href="{% url 'news_list' %}"
+        class="inline-flex items-center text-slate-400 hover:text-amber-500 font-bold text-xs uppercase tracking-widest mb-12 transition-colors group">
+        <svg class="w-4 h-4 mr-2 transform group-hover:-translate-x-1 transition-transform" fill="none"
+            stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M15 19l-7-7 7-7" />
+        </svg>
+        Назад к новостям
+    </a>
+
+    <header class="mb-12">
+        <span class="text-amber-500 font-black uppercase text-[10px] tracking-[0.3em]">Праздники</span>
+        <h1 class="text-3xl md:text-5xl font-black text-slate-900 uppercase leading-none tracking-tight mt-4">
+            С Днём энергетика и наступающим Новым годом!
+        </h1>
+        <p class="text-slate-400 mt-6 font-medium">Дата публикации: 22 декабря 2026</p>
+    </header>
+
+    <div class="prose prose-slate max-w-none">
+
+        <div class="mb-8 overflow-hidden rounded-xl shadow-lg border border-slate-200">
+            <img src="{% static 'main/img/news/pozdravlenie-s-dnem-energetika-2026.JPG' %}"
+                alt="Поздравление с Днём энергетика и наступающим Новым годом"
+                class="w-full h-auto object-cover max-h-[400px]" />
+        </div>
+
+        <p class="text-lg text-slate-600 leading-relaxed mb-6">
+            <strong>Уважаемые партнёры! Дорогие друзья!</strong>
+        </p>
+
+        <p class="text-lg text-slate-600 leading-relaxed mb-6">
+            Поздравляем с <strong>Днём энергетика</strong>, а также с наступающим <strong>Новым
+                годом</strong>!
+        </p>
+
+        <p class="text-lg text-slate-600 leading-relaxed mb-6">
+            Этот профессиональный праздник совпадает с самым коротким днём в году. Только электричество и тепловая
+            энергия способны противостоять суровому сибирскому климату. И в этом Ваша заслуга!
+        </p>
+
+        <p class="text-lg text-slate-600 leading-relaxed mb-6">
+            Лично каждому желаем благополучия и крепкого здоровья, а предприятиям — экономического процветания. Искренне
+            надеемся на дальнейшее успешное сотрудничество.
+        </p>
+
+        <p class="text-lg font-semibold text-slate-700 text-right">
+            Коллектив АНО ДПО "Энергетик"
+        </p>
+    </div>
+</article>
+{% endblock %}
