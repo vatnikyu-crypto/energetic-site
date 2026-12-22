@@ -1,11 +1,11 @@
 {% extends 'main/base.html' %}
 {% load static %}
 
-{% block title %}Поздравление с Днём Энергетика и Новым годом{% endblock %}
+{% block title %}Поздравление с Днём Энергетика и с Новым годом{% endblock %}
 
 {% block content %}
 <div id="news-meta" style="display: none;">
-    <h1 id="meta-title">С Днём энергетика и наступающим Новым годом!</h1>
+    <h1 id="meta-title">С Днём энергетика и с наступающим Новым годом!</h1>
     <span id="meta-date">22.12.2026</span>
 </div>
 <article class="max-w-4xl mx-auto px-6 py-24">
@@ -18,44 +18,99 @@
         Назад к новостям
     </a>
 
-    <header class="mb-12">
-        <span class="text-amber-500 font-black uppercase text-[10px] tracking-[0.3em]">Праздники</span>
-        <h1 class="text-3xl md:text-5xl font-black text-slate-900 uppercase leading-none tracking-tight mt-4">
-            С Днём энергетика и наступающим Новым годом!
+    <header class="mb-10">
+        <span
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-700 font-black uppercase text-[10px] tracking-[0.25em]"
+            style="border: 1px solid #FCD34D;">
+            <svg width="12" height="12" style="width: 12px; height: 12px; flex-shrink: 0;" viewBox="0 0 24 24"
+                fill="#F59E0B">
+                <path d="M12 2L14.2 8.8L21 11L14.2 13.2L12 20L9.8 13.2L3 11L9.8 8.8L12 2Z" />
+            </svg>
+            Праздники
+        </span>
+        <h1 class="text-3xl md:text-5xl font-black text-[#4F589D] uppercase leading-tight tracking-tight mt-4">
+            С Днём энергетика и с наступающим Новым годом!
         </h1>
-        <p class="text-slate-400 mt-6 font-medium">Дата публикации: 22 декабря 2026</p>
+        <p class="text-slate-400 mt-5 font-medium">Дата публикации: 22 декабря 2026</p>
     </header>
 
-    <div class="prose prose-slate max-w-none">
+    <div class="max-w-none rounded-2xl overflow-hidden"
+        style="background: linear-gradient(135deg, #FFFBEB 0%, #FFFFFF 55%, #EEF2FF 100%); border: 1.5px solid #F59E0B; box-shadow: 0 0 0 4px rgba(251, 191, 36, 0.16), 0 10px 25px -12px rgba(180, 83, 9, 0.2);">
 
-        <div class="mb-8 overflow-hidden rounded-xl shadow-lg border border-slate-200">
-            <img src="{% static 'main/img/news/pozdravlenie-s-dnem-energetika-2026.JPG' %}"
-                alt="Поздравление с Днём энергетика и наступающим Новым годом"
-                class="w-full h-auto object-cover max-h-[400px]" />
+        <div class="flex items-start justify-center overflow-hidden"
+            style="background-color: #FFFDF5; height: 42px; border-bottom: 1px solid #FCD34D;">
+            {% for color in "123123123" %}
+            <svg width="72" height="40" viewBox="0 0 72 40" fill="none"
+                style="width: 72px; height: 40px; flex-shrink: 0; display: block;">
+                <path d="M0 4 Q36 22 72 4" stroke="#64748B" stroke-width="1.5" />
+                <rect x="33" y="13" width="6" height="5" rx="1" fill="#475569" />
+                {% if color == "1" %}
+                <circle cx="36" cy="24" r="9" fill="#F59E0B" fill-opacity="0.22" />
+                <ellipse cx="36" cy="23.5" rx="4.5" ry="5.5" fill="#F59E0B" />
+                <circle cx="34.5" cy="21.5" r="1.4" fill="#FEF3C7" />
+                {% elif color == "2" %}
+                <circle cx="36" cy="24" r="9" fill="#4F589D" fill-opacity="0.2" />
+                <ellipse cx="36" cy="23.5" rx="4.5" ry="5.5" fill="#4F589D" />
+                <circle cx="34.5" cy="21.5" r="1.4" fill="#E0E7FF" />
+                {% else %}
+                <circle cx="36" cy="24" r="9" fill="#FBBF24" fill-opacity="0.26" />
+                <ellipse cx="36" cy="23.5" rx="4.5" ry="5.5" fill="#FBBF24" />
+                <circle cx="34.5" cy="21.5" r="1.4" fill="#FFFBEB" />
+                {% endif %}
+            </svg>
+            {% endfor %}
         </div>
 
-        <p class="text-lg text-slate-600 leading-relaxed mb-6">
-            <strong>Уважаемые партнёры! Дорогие друзья!</strong>
-        </p>
+        <div class="p-6 md:p-10">
+            <div class="mb-8 rounded-xl shadow-md"
+                style="padding: 4px; background-color: #FFFFFF; border: 1.5px solid #FBBF24; box-shadow: 0 6px 18px -8px rgba(217, 119, 6, 0.35);">
+                <div class="overflow-hidden rounded-lg">
+                    <img src="{% static 'main/img/news/pozdravlenie-s-dnem-energetika-2026.JPG' %}"
+                        alt="Поздравление с Днём энергетика и с наступающим Новым годом"
+                        class="w-full h-auto object-cover max-h-[420px] block" />
+                </div>
+            </div>
 
-        <p class="text-lg text-slate-600 leading-relaxed mb-6">
-            Поздравляем с <strong>Днём энергетика</strong>, а также с наступающим <strong>Новым
-                годом</strong>!
-        </p>
+            <p class="text-xl font-bold text-[#4F589D] leading-relaxed mb-6">
+                Уважаемые партнёры! Дорогие друзья!
+            </p>
 
-        <p class="text-lg text-slate-600 leading-relaxed mb-6">
-            Этот профессиональный праздник совпадает с самым коротким днём в году. Только электричество и тепловая
-            энергия способны противостоять суровому сибирскому климату. И в этом Ваша заслуга!
-        </p>
+            <p class="text-lg text-slate-700 leading-relaxed mb-6">
+                Поздравляем с <strong class="text-[#4F589D]">Днём энергетика</strong>, а также с наступающим
+                <strong class="text-amber-600">Новым годом</strong>!
+            </p>
 
-        <p class="text-lg text-slate-600 leading-relaxed mb-6">
-            Лично каждому желаем благополучия и крепкого здоровья, а предприятиям — экономического процветания. Искренне
-            надеемся на дальнейшее успешное сотрудничество.
-        </p>
+            <p class="text-lg text-slate-700 leading-relaxed mb-6">
+                Этот профессиональный праздник совпадает с самым коротким днём в году. Только электричество и тепловая
+                энергия способны противостоять суровому сибирскому климату. И в этом Ваша заслуга!
+            </p>
 
-        <p class="text-lg font-semibold text-slate-700 text-right">
-            Коллектив АНО ДПО "Энергетик"
-        </p>
+            <p class="text-lg text-slate-700 leading-relaxed mb-8">
+                Лично каждому желаем благополучия и крепкого здоровья, а предприятиям — экономического процветания.
+                Искренне
+                надеемся на дальнейшее успешное сотрудничество.
+            </p>
+
+            <div class="flex items-center gap-3 mb-5">
+                <span style="flex: 1; height: 1px; background: linear-gradient(90deg, transparent, #F59E0B);"></span>
+                <svg width="14" height="14" style="width: 14px; height: 14px; flex-shrink: 0;" viewBox="0 0 24 24"
+                    fill="#F59E0B">
+                    <path d="M12 2L14.2 8.8L21 11L14.2 13.2L12 20L9.8 13.2L3 11L9.8 8.8L12 2Z" />
+                </svg>
+                <span style="flex: 1; height: 1px; background: linear-gradient(90deg, #F59E0B, transparent);"></span>
+            </div>
+
+            <div class="flex items-center justify-between gap-4">
+                <svg width="20" height="20" style="width: 20px; height: 20px; flex-shrink: 0; color: #D97706;"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+                    <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07" />
+                    <path d="M12 6l-2-2M12 6l2-2M12 18l-2 2M12 18l2 2M6 12l-2-2M6 12l-2 2M18 12l-2-2M18 12l2 2" />
+                </svg>
+                <p class="text-lg font-bold text-[#4F589D] text-right">
+                    Коллектив АНО ДПО «Энергетик»
+                </p>
+            </div>
+        </div>
     </div>
 </article>
 {% endblock %}
