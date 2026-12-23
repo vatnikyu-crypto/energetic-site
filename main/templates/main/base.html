@@ -504,13 +504,11 @@
             height: auto !important;
         }
 
-        /* Новогодний снег по бокам */
         #snow-container {
             position: fixed;
             inset: 0;
             pointer-events: none;
             z-index: 30;
-            /* Ниже хедера (z-50) и плавающей кнопки (z-40) */
             overflow: hidden;
         }
 
@@ -518,7 +516,6 @@
             position: absolute;
             top: -30px;
             color: #4F589D;
-            /* Фирменный синий оттенок, чтобы было видно на светлом фоне */
             user-select: none;
             will-change: transform;
             animation: snowfall linear infinite;
@@ -534,26 +531,22 @@
             }
         }
 
-        /* Отключаем снег на экранах, где нет свободных полей вокруг max-w-7xl (1280px) */
         @media (max-width: 1380px) {
             #snow-container {
                 display: none !important;
             }
         }
 
-        /* Отключаем в версии для слабовидящих */
         .is-acc-mode #snow-container {
             display: none !important;
         }
 
-        /* Отключаем, если пользователь отключил анимации в ОС */
         @media (prefers-reduced-motion: reduce) {
             #snow-container {
                 display: none !important;
             }
         }
 
-        /* 1. Новогодняя шапочка на логотип */
         .logo-ny-wrapper {
             position: relative;
             display: inline-flex;
@@ -578,7 +571,6 @@
             }
         }
 
-        /* 4. Тонкая гирлянда под синим меню */
         .ny-garland {
             position: absolute;
             top: 100%;
@@ -596,7 +588,6 @@
         @media (min-width: 768px) {
             .ny-garland {
                 top: calc(100% + 64px);
-                /* Опускаем под синюю панель меню на ПК */
             }
         }
 
@@ -609,7 +600,6 @@
             animation: ny-twinkle 2.4s infinite ease-in-out alternate;
         }
 
-        /* Цоколь лампочки */
         .ny-bulb::before {
             content: '';
             position: absolute;
@@ -621,7 +611,6 @@
             border-radius: 1px;
         }
 
-        /* Фирменные цвета огоньков: золотой, голубой, белый, теплый красный */
         .ny-bulb:nth-child(4n+1) {
             background: #F59E0B;
             box-shadow: 0 2px 8px #F59E0B;
@@ -658,7 +647,6 @@
             }
         }
 
-        /* Отключаем украшения в версии для слабовидящих и при отключенной анимации */
         .is-acc-mode .ny-santa-hat,
         .is-acc-mode .ny-garland {
             display: none !important;
@@ -999,10 +987,10 @@
                     ОБУЧЕНИЕ
                 </a>
 
-                <!-- СДО ПЛАТФОРМА -->
-                <a href="https://edu.dpo-energo.ru/" target="_blank"
+                <!-- СДО ЭНЕРГЕТИК -->
+                <a href="https://sdo.dpo-energo.ru/" target="_blank"
                     class="py-5 hover:text-[#F59E0B] transition-colors duration-300">
-                    СДО "ПЛАТФОРМА"
+                    СДО "ЭНЕРГЕТИК"
                 </a>
 
                 <!-- КОНТАКТЫ -->
@@ -1074,9 +1062,9 @@
             <a href="{% url 'education' %}"
                 class="text-white text-xl font-black uppercase tracking-[0.2em] hover:text-[#F59E0B] transition-colors">Обучение</a>
 
-            <a href="https://edu.dpo-energo.ru" target="_blank"
+            <a href="https://sdo.dpo-energo.ru/" target="_blank"
                 class="text-white text-xl font-black uppercase tracking-[0.2em] hover:text-[#F59E0B] transition-colors">СДО
-                "Платформа"</a>
+                "Энергетик"</a>
 
             <a href="{% url 'contacts' %}"
                 class="text-white text-xl font-black uppercase tracking-[0.2em] hover:text-[#F59E0B] transition-colors">Контакты</a>
